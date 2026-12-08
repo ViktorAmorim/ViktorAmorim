@@ -144,5 +144,6 @@ Tenho como próximo objetivo explorar a integração de modelos de Inteligência
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-victor-fullstack/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-34D399?style=for-the-badge&logo=googlechrome&logoColor=white)](https://viktoramorim.github.io/Portfolio/)
 
 📍 Santa Catarina, Brasil.
